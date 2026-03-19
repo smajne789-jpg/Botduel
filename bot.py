@@ -1,4 +1,3 @@
-
 import asyncio
 import random
 import aiosqlite
@@ -13,10 +12,10 @@ from aiogram.fsm.state import StatesGroup, State
 from aiogram.fsm.context import FSMContext
 
 # ================= CONFIG =================
-BOT_TOKEN = "PASTE_BOT_TOKEN_HERE"
-ADMIN_ID = 123456789  # <-- ВСТАВЬ СВОЙ ID
-WITHDRAW_CHANNEL_ID = -1001234567890
-CRYPTO_PAY_TOKEN = "PASTE_CRYPTO_PAY_API_TOKEN_HERE"
+BOT_TOKEN = "8706062192:AAFwM2ZxkVnXqoGuDVSXGcdf5Cw3tbuEl5A"
+ADMIN_ID = 8034491282  # <-- ВСТАВЬ СВОЙ ID
+WITHDRAW_CHANNEL_ID = -5113722562
+CRYPTO_PAY_TOKEN = "552774:AAmFNSbZesnNHDgVLPMvv2jLhHyfxY3mylr"
 
 COMMISSION_PERCENT = 0.10
 
